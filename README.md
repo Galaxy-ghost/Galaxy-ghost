@@ -21,7 +21,7 @@
 ## About Me
 
 * 🔭 Researching **Generative Recommendation Systems**
-* 🧠 Interested in **Generative recommendation, **
+* 🧠 Interested in **Generative recommendation**
 * 🤖 Exploring **Transformer, Diffusion / Flow Matching**
 * 🌱 Currently improving my **C++** and **Python**
 * 🐧 Linux enthusiast
