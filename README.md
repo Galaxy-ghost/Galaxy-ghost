@@ -21,10 +21,9 @@
 ## About Me
 
 * 🔭 Researching **Generative Recommendation Systems**
-* 🧠 Interested in **Semantic IDs, Generative Retrieval, and Recommendation Foundation Models**
-* 🤖 Exploring **Transformer, RWKV, Diffusion / Flow Matching, and LLM-based architectures**
-* 🔎 Learning **RAG, representation learning, and efficient retrieval**
-* 🌱 Currently improving my **C++** and **PyTorch**
+* 🧠 Interested in **Generative recommendation, **
+* 🤖 Exploring **Transformer, Diffusion / Flow Matching**
+* 🌱 Currently improving my **C++** and **Python**
 * 🐧 Linux enthusiast
 * 📫 WeChat: `Shinax06`
 
