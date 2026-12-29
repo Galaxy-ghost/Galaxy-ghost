@@ -1,66 +1,8 @@
-<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/galaxy-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/galaxy-light-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/galaxy-dark.svg">
+  <img src="assets/galaxy-light.svg" width="100%" alt="A galaxy closes into an eye. The eye opens, looks around, looks at you, blinks, and scatters into the word Shinax.">
+</picture>
 
-# Hi, I'm Shinax 👋
-
-### Generative Recommendation · LLMs · Machine Learning
-
-<p>
-  Exploring how generative models can reshape recommendation systems.
-</p>
-
-<p>
-  <a href="https://github.com/Galaxy-ghost">
-    <img src="https://komarev.com/ghpvc/?username=Galaxy-ghost&style=flat-square" />
-  </a>
-</p>
-
-</div>
-
----
-
-## About Me
-
-* 🔭 Researching **Generative Recommendation Systems**
-* 🧠 Interested in **Generative recommendation**
-* 🤖 Exploring **Transformer, Diffusion / Flow Matching**
-* 🌱 Currently improving my **C++** and **Python**
-* 🐧 Linux enthusiast
-* 📫 WeChat: `Shinax06`
-
----
-
-## Research Interests
-
-```text
-Generative Recommendation
-├── Semantic ID & Item Tokenization
-├── Generative Retrieval
-├── Sequential Recommendation
-├── Recommendation Foundation Models
-│
-LLM / Representation Learning
-├── Transformer
-├── RWKV & Efficient Architectures
-├── Diffusion / Flow Matching
-└── Retrieval-Augmented Generation
-```
-
----
-
-## Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,cpp,linux,git,github,vscode,neovim&theme=dark" />
-</p>
-
-
-<!--
-**Galaxy-ghost/Galaxy-ghost** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 Hi, I’m @Galaxy-ghost
-- 🌱 I’m currently learning c++,Golang
-- 📫 How to reach me: [Wechat]Shinax06
-
--->
+<p align="center"><sub>7,007 stars, moved by <a href="src/flow.py">flow matching</a>. WeChat <code>Shinax06</code></sub></p>
